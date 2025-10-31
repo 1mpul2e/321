@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Configuration.Проф" id="f916654b-938f-4a7f-993e-6238eae227c6" configVersion="380c533db8985e9a8417b1111184803eb7c864f5"/>
+		<Metadata name="Language.Русский" id="392622e7-52e6-4d12-ad0c-5ec0aba5f623" configVersion="aad59ac978b95bead7eb28d1dfd7cfc029edb70f"/>
+		<Metadata name="Role.пр_ОсновнаяРоль" id="00313ca5-146a-4bc7-92f4-c07590fbdbca" configVersion="9f1a465e12163dcd40cd914e463839e1388d309b"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
