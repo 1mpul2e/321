@@ -66,6 +66,7 @@
 		<ChildObjects>
 			<Language>Русский</Language>
 			<Role>пр_ОсновнаяРоль</Role>
+			<Catalog>пр_тест</Catalog>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
